@@ -2,7 +2,7 @@
  "ui": {
   "title": "Tesla Delivery Checklist",
   "subtitle": "Vistoria do carro no dia da entrega",
-  "privacy": "Esta app não comunica nenhum dado: tudo fica guardado apenas neste dispositivo. Sem análise nem chamadas de rede, exceto carregar a própria app.",
+  "privacy": "Sem partilhar, esta app não comunica nenhum dado: tudo fica guardado apenas neste dispositivo. Se partilhares a revisão, os dados viajam cifrados com o código e o servidor não os consegue ler.",
   "vehicle": "Veículo",
   "plate": "Matrícula",
   "vin": "VIN (chassis)",
@@ -15,16 +15,12 @@
   "before": "Antes de ir",
   "after": "Depois da entrega",
   "progress": "Progresso",
-  "done": "feitos",
   "of": "de",
   "ok": "OK",
   "bad": "Problema",
   "na": "N/A",
   "note": "Nota",
-  "notePh": "Descreve o problema ou adiciona uma nota…",
-  "markAll": "Marcar tudo OK",
-  "clearAll": "Limpar secção",
-  "nav": "Ir para secção",
+  "notePh": "Onde exatamente? Descreve o problema ou adiciona uma nota…",
   "summary": "Resumo",
   "issuesTitle": "Incidências",
   "noIssues": "Sem incidências marcadas. Se encontrares um problema, marca-o como «Problema» e aparecerá aqui.",
@@ -46,18 +42,12 @@
   "credit": "Lista baseada na checklist de EdaL (Enrique DC) em Pedidos Tesla.",
   "offline": "Funciona sem ligação",
   "date": "Data",
-  "signature": "Assinatura",
   "signatureName": "Nome e assinatura",
   "signatureDate": "Data da assinatura",
   "generated": "Gerado",
   "legend": "☐ pendente · ☑ OK · ⚠ problema · – N/A",
   "pdfIssues": "Resumo de incidências",
   "pdfNone": "Sem incidências.",
-  "pdfNotes": "Notas",
-  "expandAll": "Expandir tudo",
-  "collapseAll": "Recolher tudo",
-  "itemsOf": "itens",
-  "about": "Sobre",
   "noteToggle": "Adicionar nota",
   "editing": "Alterações guardadas neste dispositivo",
   "saved": "Guardado",
@@ -66,41 +56,129 @@
   "saveFail": "⚠ Não é possível guardar neste dispositivo (armazenamento cheio, bloqueado ou modo privado). Os seus dados NÃO estão a ser guardados: gere o PDF ou faça capturas antes de fechar.",
   "disclaimer": "Não é afiliada à Tesla, Inc. É apenas um guia de ajuda e sugestão: os autores não se responsabilizam por nada, nem por decisões tomadas, defeitos não detetados, erros ou omissões, nem pela utilização desta informação. Confirme sempre com a Tesla e as fontes oficiais.",
   "completed": "concluído",
-  "pendingOne": "Pendente"
+  "pendingOne": "Pendente",
+  "critical": "Impede a assinatura",
+  "critShort": "Crítico",
+  "minutes": "{n} min",
+  "next": "Próxima paragem: {t}",
+  "cardDone": "Card concluída",
+  "allPendingOk": "Marcar {n} pendentes como OK",
+  "undo": "Anular",
+  "markedOk": "{n} pontos marcados como OK",
+  "clearCard": "Limpar card",
+  "clearConfirm": "Remover as marcações desta card?",
+  "cleared": "Marcações removidas",
+  "continue": "Seguir",
+  "assignee": "Responsável",
+  "nobody": "Sem atribuição",
+  "mine": "As minhas cards",
+  "allCards": "Todas",
+  "who_home": "antes do dia",
+  "who_all": "todos",
+  "who_A": "pessoa A",
+  "who_B": "pessoa B",
+  "who_AB": "A e B",
+  "who_later": "sem pressa",
+  "shareTitle": "Revisão partilhada",
+  "shareIntro": "Partilha esta lista com um código para rever ao mesmo tempo a partir de vários telemóveis. Cada marcação chega aos outros de imediato.",
+  "sharePrivacy": "Opcional. Os dados são cifrados no teu telemóvel com o código antes de saírem; o servidor só guarda texto cifrado que não consegue ler e apaga-o após 30 dias sem uso.",
+  "shareStart": "Partilhar esta revisão",
+  "join": "Juntar-me com um código",
+  "seedLabel": "Código (quatro palavras e um número)",
+  "seedBad": "O código não é válido: devem ser quatro palavras da lista e um número de dois algarismos.",
+  "yourName": "O teu nome na lista",
+  "namePh": "p. ex. Ana",
+  "nameNeeded": "Escreve o teu nome para que os outros saibam quem marca.",
+  "joinBtn": "Juntar-me",
+  "joined": "Juntaste-te à revisão partilhada",
+  "shared": "Revisão partilhada: passa o código a quem te acompanha",
+  "deriving": "A preparar a cifragem…",
+  "cryptoFail": "Este navegador não permite a cifragem necessária. Abre a app por HTTPS num navegador atual.",
+  "codeOf": "Código da revisão",
+  "copyCode": "Copiar código",
+  "copyLink": "Copiar ligação",
+  "sendLink": "Enviar ligação",
+  "copied": "Copiado",
+  "copyFail": "Não foi possível copiar: seleciona o código e copia-o à mão.",
+  "qrHint": "Lê-o com a câmara do outro telemóvel: abre a app com o código já preenchido.",
+  "codeSecret": "Quem tiver o código pode ver e alterar a lista. Partilha-o só com quem revê contigo.",
+  "stopShare": "Deixar de partilhar",
+  "stopConfirm": "Este telemóvel deixa de sincronizar. Ficas com uma cópia local da lista; os outros mantêm a sua.",
+  "stopped": "Já não partilhas esta revisão",
+  "st_on": "Sincronizado",
+  "st_connecting": "A ligar…",
+  "st_off": "Sem ligação: as alterações serão enviadas quando voltar",
+  "st_unavailable": "O servidor de sincronização não está disponível. O que marcares fica guardado neste telemóvel e será enviado quando voltar.",
+  "people": "Quem faz o quê",
+  "you": "tu",
+  "online": "Online",
+  "offlinePeer": "Desligado",
+  "noCards": "Sem cards atribuídas",
+  "autoAssign": "Distribuir cards automaticamente",
+  "autoAssignNeed": "É preciso pelo menos outra pessoa ligada para distribuir.",
+  "autoAssigned": "Cards distribuídas",
+  "activity": "Últimas alterações",
+  "act_mark": "{who} marcou {state} em {t}",
+  "act_clear": "{who} removeu a marcação de {t}",
+  "act_note": "{who} escreveu uma nota em {t}",
+  "someone": "Alguém",
+  "conflict": "{who} alterou-o ao mesmo tempo que tu",
+  "otherLists": "Outras revisões neste dispositivo",
+  "open": "Abrir",
+  "delete": "Apagar",
+  "deleteConfirm": "Apagar esta revisão deste dispositivo? Não é possível anular.",
+  "untitled": "Revisão sem matrícula",
+  "sharedTag": "partilhada",
+  "resetShared": "Isto retira este telemóvel da revisão partilhada e começa uma lista nova vazia. Os outros não perdem nada. Continuar?",
+  "reviewedBy": "Revisto por",
+  "peopleChip": "{n} ligados",
+  "joinLink": "Abriste uma ligação de revisão partilhada. Escreve o teu nome e carrega em «Juntar-me».",
+  "nav": "Ir para a fase",
+  "itemsWord": "pontos",
+  "peopleOne": "Só tu ligado",
+  "offShort": "Sem ligação"
  },
- "sec": {
-  "prep": {
-   "t": "Identificação e preparação",
-   "i": "Antes de olhar para o carro: que seja o teu, com o que pediste e com os papéis em ordem."
+ "phase": {
+  "home": {
+   "t": "Em casa",
+   "i": "Dias antes. Qualquer pessoa da revisão partilhada pode ir tratando disto."
   },
-  "ext": {
-   "t": "Exterior e interior",
-   "i": "Dá uma volta completa ao veículo e verifica depois todos os lugares e compartimentos."
+  "arrive": {
+   "t": "À chegada",
+   "i": "No balcão, antes de tocar no carro: confirma que é o teu e que os papéis estão em ordem."
   },
-  "func": {
-   "t": "Comandos e conforto",
-   "i": "Testa as funções instaladas no teu veículo, com o manual como referência."
+  "out": {
+   "t": "Volta por fora",
+   "i": "Com lanterna, dando a volta ao carro num só sentido."
   },
-  "tech": {
-   "t": "Tecnologia e carregamento",
-   "i": "Verifica acessos, conectividade, carregamento e os acessórios da tua encomenda."
+  "in": {
+   "t": "Dentro",
+   "i": "Sentado, com o ecrã ligado e o manual à mão."
   },
-  "end": {
-   "t": "Fecho e incidências",
-   "i": "Deixa registo do que ficou pendente e guarda uma cópia com as tuas fotografias."
+  "sign": {
+   "t": "Antes de assinar",
+   "i": "Em conjunto, com todas as incidências à vista."
+  },
+  "after": {
+   "t": "Depois",
+   "i": "Primeiras viagens e, se aplicável, o envio de barco."
   }
  },
- "grp": {
-  "g-prep": "Identificação",
-  "g-docs": "Documentação e trâmites (Portugal)",
-  "g-ext": "Exterior",
-  "g-int": "Interior",
-  "g-ctl": "Aberturas, luzes e comandos",
-  "g-seat": "Bancos e equipamento",
-  "g-scr": "Ecrãs e conectividade",
-  "g-chg": "Carregamento, acessórios e viagem",
-  "g-end": "Entrega e primeiros trajetos",
-  "g-ship": "Envio de barco para outra ilha (se aplicável)"
+ "card": {
+  "c-docs": "Documentos, seguro e marcação",
+  "c-arrive": "Essencial: é o teu carro",
+  "c-body": "Carroçaria e pintura",
+  "c-wheels": "Rodas e parte inferior",
+  "c-lights": "Luzes e buzina, a dois",
+  "c-trunks": "Capô e bagageiras",
+  "c-driver": "Posto de condução",
+  "c-cabin": "Acabamentos interiores",
+  "c-rear": "Lugares traseiros",
+  "c-screen": "Ecrã, app e chaves",
+  "c-charge": "Carregamento e tomadas",
+  "c-acc": "Acessórios da encomenda",
+  "c-sign": "Incidências e assinatura",
+  "c-after": "Primeiros dias e envio"
  },
  "prep": [
   {
@@ -113,7 +191,7 @@
   },
   {
    "t": "Documentação",
-   "x": "Leva CC, carta de condução, seguro e os papéis da secção 1. Descarrega os documentos da tua conta Tesla."
+   "x": "Leva CC, carta de condução, seguro e os papéis da card 1. Descarrega os documentos da tua conta Tesla."
   },
   {
    "t": "Fotos de tudo",

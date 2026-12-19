@@ -1,395 +1,218 @@
 {
- "sections": [
+ "phases": [
   {
-   "id": "prep",
-   "groups": [
+   "id": "home",
+   "cards": [
     {
-     "id": "g-prep",
+     "id": "c-docs",
+     "min": 15,
+     "who": "home",
      "items": [
-      {
-       "id": "P01"
-      },
-      {
-       "id": "P02"
-      },
-      {
-       "id": "P03"
-      },
-      {
-       "id": "P04"
-      },
-      {
-       "id": "P05"
-      },
-      {
-       "id": "P06"
-      }
-     ]
-    },
-    {
-     "id": "g-docs",
-     "items": [
-      {
-       "id": "D01",
-       "src": "https://www.tesla.com/pt_pt/support/faq",
-       "added": true
-      },
-      {
-       "id": "D02",
-       "src": "https://www.reddit.com/r/TeslaPortugal/comments/1wdc5ct/how_many_days_before_delivery_does_tesla_register/",
-       "added": true
-      },
-      {
-       "id": "D03",
-       "src": "https://www.reddit.com/r/TeslaPortugal/comments/1wps210/duvida_entrega_hoje_as_1500documentos/",
-       "added": true
-      },
-      {
-       "id": "D04",
-       "src": "https://www.reddit.com/r/TeslaPortugal/comments/1wps210/duvida_entrega_hoje_as_1500documentos/",
-       "added": true
-      },
-      {
-       "id": "D05",
-       "src": "https://www.reddit.com/r/TeslaPortugal/comments/1wps210/duvida_entrega_hoje_as_1500documentos/",
-       "added": true
-      },
-      {
-       "id": "D06",
-       "src": "https://www.abstractocean.com/apps/delivery-checklist/model-3",
-       "added": true
-      },
-      {
-       "id": "D07",
-       "src": "https://www.reddit.com/r/TeslaPortugal/comments/1uf7ga7/modelo_y_standard_entrega_hoje/",
-       "added": true
-      },
-      {
-       "id": "D08",
-       "added": true,
-       "from": "user"
-      }
+      {"id": "D02", "src": "https://www.reddit.com/r/TeslaPortugal/comments/1wdc5ct/how_many_days_before_delivery_does_tesla_register/", "added": true, "crit": true},
+      {"id": "D01", "src": "https://www.tesla.com/pt_pt/support/faq", "added": true},
+      {"id": "D03", "src": "https://www.reddit.com/r/TeslaPortugal/comments/1wps210/duvida_entrega_hoje_as_1500documentos/", "added": true},
+      {"id": "D05", "src": "https://www.reddit.com/r/TeslaPortugal/comments/1wps210/duvida_entrega_hoje_as_1500documentos/", "added": true},
+      {"id": "D07", "src": "https://www.reddit.com/r/TeslaPortugal/comments/1uf7ga7/modelo_y_standard_entrega_hoje/", "added": true},
+      {"id": "D08", "added": true, "from": "user"},
+      {"id": "P01"},
+      {"id": "M01", "added": true, "from": "user"}
      ]
     }
    ]
   },
   {
-   "id": "ext",
-   "groups": [
+   "id": "arrive",
+   "cards": [
     {
-     "id": "g-ext",
+     "id": "c-arrive",
+     "min": 5,
+     "who": "all",
      "items": [
-      {
-       "id": "E01"
-      },
-      {
-       "id": "E02"
-      },
-      {
-       "id": "E03"
-      },
-      {
-       "id": "E04"
-      },
-      {
-       "id": "E05"
-      },
-      {
-       "id": "E06"
-      },
-      {
-       "id": "E07"
-      },
-      {
-       "id": "E08"
-      },
-      {
-       "id": "E09"
-      },
-      {
-       "id": "E10"
-      },
-      {
-       "id": "E11"
-      },
-      {
-       "id": "E12",
-       "src": "https://www.abstractocean.com/apps/delivery-checklist/model-3",
-       "added": true
-      },
-      {
-       "id": "E13",
-       "src": "https://www.reddit.com/r/TeslaPortugal/comments/1uf7ga7/modelo_y_standard_entrega_hoje/",
-       "added": true
-      },
-      {
-       "id": "E14",
-       "src": "https://service.tesla.com/docs/Model3/ServiceManual/en-us/GUID-C24C6004-94BF-4099-8681-8D6598EE6E50.html",
-       "added": true
-      },
-      {
-       "id": "E15",
-       "added": true,
-       "from": "user"
-      }
-     ]
-    },
-    {
-     "id": "g-int",
-     "items": [
-      {
-       "id": "I01"
-      },
-      {
-       "id": "I02"
-      },
-      {
-       "id": "I03"
-      },
-      {
-       "id": "I04"
-      },
-      {
-       "id": "I05"
-      },
-      {
-       "id": "I06"
-      },
-      {
-       "id": "I07"
-      }
+      {"id": "P02", "crit": true},
+      {"id": "P03", "crit": true},
+      {"id": "P04", "crit": true},
+      {"id": "D06", "src": "https://www.abstractocean.com/apps/delivery-checklist/model-3", "added": true, "crit": true},
+      {"id": "D04", "src": "https://www.reddit.com/r/TeslaPortugal/comments/1wps210/duvida_entrega_hoje_as_1500documentos/", "added": true, "crit": true},
+      {"id": "P05", "crit": true},
+      {"id": "E14", "src": "https://service.tesla.com/docs/Model3/ServiceManual/en-us/GUID-C24C6004-94BF-4099-8681-8D6598EE6E50.html", "added": true, "crit": true},
+      {"id": "P06"}
      ]
     }
    ]
   },
   {
-   "id": "func",
-   "groups": [
+   "id": "out",
+   "cards": [
     {
-     "id": "g-ctl",
+     "id": "c-body",
+     "min": 8,
+     "who": "A",
      "items": [
-      {
-       "id": "F01"
-      },
-      {
-       "id": "F02"
-      },
-      {
-       "id": "F03"
-      },
-      {
-       "id": "F04"
-      },
-      {
-       "id": "F05"
-      },
-      {
-       "id": "F06"
-      },
-      {
-       "id": "F07"
-      },
-      {
-       "id": "F08"
-      },
-      {
-       "id": "F09"
-      },
-      {
-       "id": "F10"
-      }
+      {"id": "E01", "crit": true},
+      {"id": "E03", "crit": true},
+      {"id": "E02"},
+      {"id": "E06"},
+      {"id": "E12", "src": "https://www.abstractocean.com/apps/delivery-checklist/model-3", "added": true},
+      {"id": "E04"},
+      {"id": "E07"}
      ]
     },
     {
-     "id": "g-seat",
+     "id": "c-wheels",
+     "min": 4,
+     "who": "A",
      "items": [
-      {
-       "id": "F11"
-      },
-      {
-       "id": "F12"
-      },
-      {
-       "id": "F13"
-      },
-      {
-       "id": "F14"
-      },
-      {
-       "id": "F15"
-      },
-      {
-       "id": "F16"
-      },
-      {
-       "id": "F17"
-      }
+      {"id": "E13", "src": "https://www.reddit.com/r/TeslaPortugal/comments/1uf7ga7/modelo_y_standard_entrega_hoje/", "added": true, "crit": true},
+      {"id": "E08"},
+      {"id": "E09"},
+      {"id": "E10"},
+      {"id": "E11"}
+     ]
+    },
+    {
+     "id": "c-lights",
+     "min": 3,
+     "who": "AB",
+     "items": [
+      {"id": "F01"},
+      {"id": "F02"},
+      {"id": "E05"},
+      {"id": "F10"}
+     ]
+    },
+    {
+     "id": "c-trunks",
+     "min": 3,
+     "who": "A",
+     "items": [
+      {"id": "E15", "added": true, "from": "user"},
+      {"id": "F07"},
+      {"id": "F08"},
+      {"id": "I06"}
      ]
     }
    ]
   },
   {
-   "id": "tech",
-   "groups": [
+   "id": "in",
+   "cards": [
     {
-     "id": "g-scr",
+     "id": "c-driver",
+     "min": 5,
+     "who": "B",
      "items": [
-      {
-       "id": "T01"
-      },
-      {
-       "id": "T02"
-      },
-      {
-       "id": "T03"
-      },
-      {
-       "id": "T04"
-      },
-      {
-       "id": "T05"
-      },
-      {
-       "id": "T06"
-      },
-      {
-       "id": "T07"
-      },
-      {
-       "id": "T08"
-      },
-      {
-       "id": "T09",
-       "src": "https://www.abstractocean.com/apps/delivery-checklist/model-3",
-       "added": true
-      },
-      {
-       "id": "T10",
-       "src": "https://www.abstractocean.com/apps/delivery-checklist/model-3",
-       "added": true
-      },
-      {
-       "id": "T11",
-       "src": "https://www.accessoriesfortesla.com/post/ultimate-tesla-delivery-checklist-for-2026-highland-and-juniper-models",
-       "added": true
-      }
+      {"id": "I03"},
+      {"id": "F11"},
+      {"id": "F06"},
+      {"id": "F09"},
+      {"id": "F05"},
+      {"id": "F15"},
+      {"id": "F04"}
      ]
     },
     {
-     "id": "g-chg",
+     "id": "c-cabin",
+     "min": 5,
+     "who": "B",
      "items": [
-      {
-       "id": "C01"
-      },
-      {
-       "id": "C02"
-      },
-      {
-       "id": "C03"
-      },
-      {
-       "id": "C04"
-      },
-      {
-       "id": "A01"
-      },
-      {
-       "id": "A02"
-      },
-      {
-       "id": "A03"
-      },
-      {
-       "id": "A04"
-      },
-      {
-       "id": "A05"
-      },
-      {
-       "id": "A06",
-       "src": "https://www.reddit.com/r/teslamotors/comments/17ixfjr/looks_like_new_model_3s_highland_are_coming_with/",
-       "added": true
-      },
-      {
-       "id": "A07",
-       "src": "https://teslaowners.uk/new-car-collection-checklist/",
-       "added": true
-      }
+      {"id": "I01"},
+      {"id": "I02"},
+      {"id": "I04"},
+      {"id": "I07"},
+      {"id": "F13"},
+      {"id": "F03"},
+      {"id": "F16"}
+     ]
+    },
+    {
+     "id": "c-rear",
+     "min": 3,
+     "who": "B",
+     "items": [
+      {"id": "F12"},
+      {"id": "F14"},
+      {"id": "I05"},
+      {"id": "F17"}
+     ]
+    },
+    {
+     "id": "c-screen",
+     "min": 7,
+     "who": "B",
+     "items": [
+      {"id": "T01"},
+      {"id": "T02"},
+      {"id": "T03"},
+      {"id": "T06"},
+      {"id": "T07"},
+      {"id": "T09", "src": "https://www.abstractocean.com/apps/delivery-checklist/model-3", "added": true},
+      {"id": "T10", "src": "https://www.abstractocean.com/apps/delivery-checklist/model-3", "added": true},
+      {"id": "T08"},
+      {"id": "T11", "src": "https://www.accessoriesfortesla.com/post/ultimate-tesla-delivery-checklist-for-2026-highland-and-juniper-models", "added": true}
+     ]
+    },
+    {
+     "id": "c-charge",
+     "min": 5,
+     "who": "A",
+     "items": [
+      {"id": "T04"},
+      {"id": "T05"},
+      {"id": "C01"},
+      {"id": "C02"},
+      {"id": "C03"},
+      {"id": "A07", "src": "https://teslaowners.uk/new-car-collection-checklist/", "added": true},
+      {"id": "C04"}
+     ]
+    },
+    {
+     "id": "c-acc",
+     "min": 3,
+     "who": "A",
+     "items": [
+      {"id": "A01"},
+      {"id": "A02"},
+      {"id": "A03"},
+      {"id": "A05"},
+      {"id": "A06", "src": "https://www.reddit.com/r/teslamotors/comments/17ixfjr/looks_like_new_model_3s_highland_are_coming_with/", "added": true},
+      {"id": "A04"}
      ]
     }
    ]
   },
   {
-   "id": "end",
-   "groups": [
+   "id": "sign",
+   "cards": [
     {
-     "id": "g-end",
+     "id": "c-sign",
+     "min": 5,
+     "who": "all",
      "items": [
-      {
-       "id": "S01"
-      },
-      {
-       "id": "S02"
-      },
-      {
-       "id": "S03"
-      },
-      {
-       "id": "S04"
-      },
-      {
-       "id": "T12",
-       "src": "https://www.reddit.com/r/TeslaPortugal/comments/1w5q5jp/feedback_de_levantamentos_recentes_pneus_giti/",
-       "added": true
-      },
-      {
-       "id": "S05"
-      },
-      {
-       "id": "S06",
-       "src": "https://www.reddit.com/r/TeslaPortugal/comments/1w5q5jp/feedback_de_levantamentos_recentes_pneus_giti/",
-       "added": true
-      },
-      {
-       "id": "S07",
-       "src": "https://www.abstractocean.com/apps/delivery-checklist/model-3",
-       "added": true
-      },
-      {
-       "id": "S08",
-       "src": "https://www.abstractocean.com/apps/delivery-checklist/model-3",
-       "added": true
-      },
-      {
-       "id": "S09",
-       "src": "https://www.reddit.com/r/TeslaPortugal/comments/1uf7ga7/modelo_y_standard_entrega_hoje/",
-       "added": true
-      }
+      {"id": "S06", "src": "https://www.reddit.com/r/TeslaPortugal/comments/1w5q5jp/feedback_de_levantamentos_recentes_pneus_giti/", "added": true, "crit": true},
+      {"id": "S01", "crit": true},
+      {"id": "S08", "src": "https://www.abstractocean.com/apps/delivery-checklist/model-3", "added": true, "crit": true},
+      {"id": "S07", "src": "https://www.abstractocean.com/apps/delivery-checklist/model-3", "added": true, "crit": true},
+      {"id": "S02"},
+      {"id": "S05"},
+      {"id": "S03"}
      ]
-    },
+    }
+   ]
+  },
+  {
+   "id": "after",
+   "cards": [
     {
-     "id": "g-ship",
+     "id": "c-after",
+     "min": 0,
+     "who": "later",
      "items": [
-      {
-       "id": "M01",
-       "added": true,
-       "from": "user"
-      },
-      {
-       "id": "M02",
-       "added": true,
-       "from": "user"
-      },
-      {
-       "id": "M03",
-       "added": true,
-       "from": "user"
-      },
-      {
-       "id": "M04",
-       "added": true,
-       "from": "user"
-      }
+      {"id": "S04"},
+      {"id": "T12", "src": "https://www.reddit.com/r/TeslaPortugal/comments/1w5q5jp/feedback_de_levantamentos_recentes_pneus_giti/", "added": true},
+      {"id": "S09", "src": "https://www.reddit.com/r/TeslaPortugal/comments/1uf7ga7/modelo_y_standard_entrega_hoje/", "added": true},
+      {"id": "M02", "added": true, "from": "user"},
+      {"id": "M03", "added": true, "from": "user"},
+      {"id": "M04", "added": true, "from": "user"}
      ]
     }
    ]

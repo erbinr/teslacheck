@@ -1,0 +1,14 @@
+# Worker de la revisión compartida. Despliegue: cd sync && npx wrangler deploy
+# Después, en el proyecto de Pages: Settings > Bindings > Durable Object namespace
+#   nombre ROOMS, namespace teslacheck-sync_Room (lo usa functions/sync/[room].js)
+name = "teslacheck-sync"
+main = "src/index.js"
+compatibility_date = "2025-09-01"
+
+[[durable_objects.bindings]]
+name = "ROOMS"
+class_name = "Room"
+
+[[migrations]]
+tag = "v1"
+new_sqlite_classes = ["Room"]
