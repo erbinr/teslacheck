@@ -2,7 +2,7 @@
  "ui": {
   "title": "Tesla Delivery Checklist",
   "subtitle": "Car inspection on delivery day",
-  "privacy": "This app does not transmit any data: everything stays on this device only. No analytics and no network calls, other than loading the app itself.",
+  "privacy": "Without sharing, this app transmits no data: everything stays on this device only. If you share the review, data travels encrypted with the code and the server cannot read it.",
   "vehicle": "Vehicle",
   "plate": "Licence plate",
   "vin": "VIN",
@@ -15,16 +15,12 @@
   "before": "Before you go",
   "after": "After delivery",
   "progress": "Progress",
-  "done": "done",
   "of": "of",
   "ok": "OK",
   "bad": "Issue",
   "na": "N/A",
   "note": "Note",
-  "notePh": "Describe the issue or add a note…",
-  "markAll": "Mark all OK",
-  "clearAll": "Clear section",
-  "nav": "Jump to section",
+  "notePh": "Where exactly? Describe the issue or add a note…",
   "summary": "Summary",
   "issuesTitle": "Issues",
   "noIssues": "No issues marked. If you find a problem, mark it as “Issue” and it will appear here.",
@@ -46,18 +42,12 @@
   "credit": "List based on the checklist by EdaL (Enrique DC) at Pedidos Tesla.",
   "offline": "Works offline",
   "date": "Date",
-  "signature": "Signature",
   "signatureName": "Name and signature",
   "signatureDate": "Date signed",
   "generated": "Generated",
   "legend": "☐ pending · ☑ OK · ⚠ issue · – N/A",
   "pdfIssues": "Issue summary",
   "pdfNone": "No issues.",
-  "pdfNotes": "Notes",
-  "expandAll": "Expand all",
-  "collapseAll": "Collapse all",
-  "itemsOf": "items",
-  "about": "About",
   "noteToggle": "Add note",
   "editing": "Changes saved on this device",
   "saved": "Saved",
@@ -66,41 +56,129 @@
   "saveFail": "⚠ Cannot save on this device (storage full, blocked or private mode). Your data is NOT being saved: generate the PDF or take screenshots before closing.",
   "disclaimer": "Not affiliated with Tesla, Inc. This is only a help and suggestion guide: the authors accept no responsibility for anything, including decisions made, undetected defects, errors or omissions, or use of this information. Always confirm with Tesla and official sources.",
   "completed": "completed",
-  "pendingOne": "Pending"
+  "pendingOne": "Pending",
+  "critical": "Blocks signing",
+  "critShort": "Critical",
+  "minutes": "{n} min",
+  "next": "Next stop: {t}",
+  "cardDone": "Card complete",
+  "allPendingOk": "Mark {n} pending as OK",
+  "undo": "Undo",
+  "markedOk": "{n} items marked OK",
+  "clearCard": "Clear card",
+  "clearConfirm": "Remove the marks on this card?",
+  "cleared": "Marks removed",
+  "continue": "Continue",
+  "assignee": "Assigned to",
+  "nobody": "Unassigned",
+  "mine": "My cards",
+  "allCards": "All",
+  "who_home": "before the day",
+  "who_all": "everyone",
+  "who_A": "person A",
+  "who_B": "person B",
+  "who_AB": "A and B",
+  "who_later": "no rush",
+  "shareTitle": "Shared review",
+  "shareIntro": "Share this list with a code so several phones can review at once. Every mark reaches the others instantly.",
+  "sharePrivacy": "Optional. Data is encrypted on your phone with the code before it leaves; the server only stores ciphertext it cannot read, and deletes it after 30 days without use.",
+  "shareStart": "Share this review",
+  "join": "Join with a code",
+  "seedLabel": "Code (four words and a number)",
+  "seedBad": "That code is not valid: it must be four words from the list and a two-digit number.",
+  "yourName": "Your name on the list",
+  "namePh": "e.g. Ana",
+  "nameNeeded": "Enter your name so the others know who is marking.",
+  "joinBtn": "Join",
+  "joined": "You joined the shared review",
+  "shared": "Review shared: give the code to whoever is with you",
+  "deriving": "Preparing encryption…",
+  "cryptoFail": "This browser does not support the encryption needed. Open the app over HTTPS in an up-to-date browser.",
+  "codeOf": "Review code",
+  "copyCode": "Copy code",
+  "copyLink": "Copy link",
+  "sendLink": "Send link",
+  "copied": "Copied",
+  "copyFail": "Could not copy: select the code and copy it by hand.",
+  "qrHint": "Scan it with the other phone’s camera: it opens the app with the code filled in.",
+  "codeSecret": "Anyone with the code can see and change the list. Only share it with the people reviewing with you.",
+  "stopShare": "Stop sharing",
+  "stopConfirm": "This phone will stop syncing. You keep a local copy of the list; the others keep theirs.",
+  "stopped": "You have stopped sharing this review",
+  "st_on": "In sync",
+  "st_connecting": "Connecting…",
+  "st_off": "Offline: changes will be sent when you are back",
+  "st_unavailable": "The sync server is not available. What you mark is saved on this phone and will be sent when it is back.",
+  "people": "Who is doing what",
+  "you": "you",
+  "online": "Online",
+  "offlinePeer": "Offline",
+  "noCards": "No cards assigned",
+  "autoAssign": "Split cards automatically",
+  "autoAssignNeed": "At least one other person needs to be connected to split.",
+  "autoAssigned": "Cards split",
+  "activity": "Latest changes",
+  "act_mark": "{who} marked {t} as {state}",
+  "act_clear": "{who} cleared {t}",
+  "act_note": "{who} wrote a note on {t}",
+  "someone": "Someone",
+  "conflict": "{who} changed it at the same time as you",
+  "otherLists": "Other reviews on this device",
+  "open": "Open",
+  "delete": "Delete",
+  "deleteConfirm": "Delete this review from this device? This cannot be undone.",
+  "untitled": "Review without plate",
+  "sharedTag": "shared",
+  "resetShared": "This takes this phone out of the shared review and starts a new empty list. The others lose nothing. Continue?",
+  "reviewedBy": "Checked by",
+  "peopleChip": "{n} online",
+  "joinLink": "You opened a shared review link. Enter your name and press “Join”.",
+  "nav": "Go to phase",
+  "itemsWord": "items",
+  "peopleOne": "Only you online",
+  "offShort": "Offline"
  },
- "sec": {
-  "prep": {
-   "t": "Identification and preparation",
-   "i": "Before looking at the car: it is yours, as ordered, with the paperwork in order."
+ "phase": {
+  "home": {
+   "t": "At home",
+   "i": "Days before. Anyone on the shared review can work through it."
   },
-  "ext": {
-   "t": "Exterior and interior",
-   "i": "Walk fully around the vehicle, then check every seat and compartment."
+  "arrive": {
+   "t": "On arrival",
+   "i": "At the desk, before touching the car: make sure it is yours and the paperwork is right."
   },
-  "func": {
-   "t": "Controls and comfort",
-   "i": "Test the functions installed in your vehicle, using the manual as reference."
+  "out": {
+   "t": "Walk-around",
+   "i": "With a torch, going round the car in one direction."
   },
-  "tech": {
-   "t": "Technology and charging",
-   "i": "Check access, connectivity, charging and the accessories of your order."
+  "in": {
+   "t": "Inside",
+   "i": "Seated, with the screen on and the manual to hand."
   },
-  "end": {
-   "t": "Wrap-up and issues",
-   "i": "Record what is pending and keep a copy together with your photos."
+  "sign": {
+   "t": "Before signing",
+   "i": "Together, with every issue in front of you."
+  },
+  "after": {
+   "t": "Afterwards",
+   "i": "First drives and, if it applies, shipping by sea."
   }
  },
- "grp": {
-  "g-prep": "Identification",
-  "g-docs": "Paperwork and formalities (Portugal)",
-  "g-ext": "Exterior",
-  "g-int": "Interior",
-  "g-ctl": "Openings, lights and controls",
-  "g-seat": "Seats and equipment",
-  "g-scr": "Screens and connectivity",
-  "g-chg": "Charging, accessories and travel",
-  "g-end": "Handover and first drives",
-  "g-ship": "Shipping by sea to another island (if applicable)"
+ "card": {
+  "c-docs": "Paperwork, insurance and appointment",
+  "c-arrive": "Essentials: it is your car",
+  "c-body": "Body and paint",
+  "c-wheels": "Wheels and underside",
+  "c-lights": "Lights and horn, two people",
+  "c-trunks": "Bonnet and boots",
+  "c-driver": "Driver’s seat",
+  "c-cabin": "Interior finish",
+  "c-rear": "Rear seats",
+  "c-screen": "Screen, app and keys",
+  "c-charge": "Charging and sockets",
+  "c-acc": "Ordered accessories",
+  "c-sign": "Issues and signature",
+  "c-after": "First days and shipping"
  },
  "prep": [
   {
@@ -113,7 +191,7 @@
   },
   {
    "t": "Paperwork",
-   "x": "Bring ID card, driving licence, insurance and the papers from section 1. Download the documents from your Tesla account."
+   "x": "Bring ID card, driving licence, insurance and the papers from card 1. Download the documents from your Tesla account."
   },
   {
    "t": "Photograph everything",
